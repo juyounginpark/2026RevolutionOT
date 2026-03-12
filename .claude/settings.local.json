@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find C:/Users/0620f/RevolutionOT -name \"*.cs\" 2>/dev/null | head -20)",
+      "Bash(find C:/Users/0620f/RevolutionOT/Assets -name \"*.cs\" 2>/dev/null | head -20)"
+    ]
+  }
+}
